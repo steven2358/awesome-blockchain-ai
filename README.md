@@ -50,6 +50,7 @@ This list explores awesome projects that exploit the properties of blockchain te
 ### Blockchain projects for AI algorithms
 - [Danku](https://github.com/algorithmiaio/danku) - A blockchain-based protocol for evaluating and purchasing ML models on a public blockchain such as Ethereum. [Blog post.](https://algorithmia.com/research/ml-models-on-blockchain)
 - [Decentralized & Collaborative AI on Blockchain](https://github.com/microsoft/0xDeCA10B) - 0xDeCA10B is a framework to host and train publicly available machine learning models in smart contracts with incentive mechanisms to encourage good quality training data while keeping the models free to use for prediction. [Blog post.](https://www.microsoft.com/en-us/research/blog/leveraging-blockchain-to-make-machine-learning-models-more-accessible/)
+- [OLEG x402 MCP](https://x402.fored.id/mcp) - Pay-per-call Base USDC (HTTP 402 / x402) remote MCP server providing 175 verification, EVM/Solana smart-contract, and DevSecOps APIs for autonomous AI agents.
 
 ## Blockchains for data
 
