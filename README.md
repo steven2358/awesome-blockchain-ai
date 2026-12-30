@@ -78,6 +78,7 @@ This list explores awesome projects that exploit the properties of blockchain te
 ## Blockchains for autonomous agents
 
 - [Hashgraph Online (HOL)](https://hol.org/) - Universal agentic registry built on Hedera Hashgraph. Provides blockchain-based identity for AI agents using ERC-8004 standard and HCS-14 Universal Agent IDs (UAIDs). Enables agent discovery, verification, and autonomous commerce via x402 protocol.
+- [Ours](https://github.com/oursmemeg-dev/ours-mcp) - Non-custodial MCP server (48 tools) and [Agent Skills](https://github.com/oursmemeg-dev/oursmeme-agent-skills) for autonomous AI agents on BNB Smart Chain mainnet (`chainId: 56`, [ours.meme](https://ours.meme), DefiLlama-indexed) and free 10M USDC testnet sandbox (`chainId: 97`, [test.ours.meme](https://test.ours.meme)) for 2x-50x Pyth perpetuals.
 - [AgentFund](https://github.com/RioBot-Grind/agentfund) - A decentralized crowdfunding infrastructure for autonomous AI agents on Base blockchain, enabling milestone-based escrow funding for AI projects and collaborations.
 
 ## Academic Research
